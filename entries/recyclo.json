@@ -13,6 +13,7 @@
   "license": "proprietary",
   "platforms": [
     "web",
+    "android",
     "ios"
   ],
   "mcpEndpoint": "https://recyclo.cz/api/v1/mcp",

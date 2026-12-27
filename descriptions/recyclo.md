@@ -14,4 +14,4 @@ Categories and active listings are available from a public [JSON API](https://re
 
 ## Where to start
 
-The site has been running since 2025 and is in Czech. The iOS app in the App Store is also in English, German, Polish and Slovak. Accounts are created with an e-mail address or through Google. The page [Jak to funguje](https://recyclo.cz/jak-funguje) explains selling and buying step by step.
+The site has been running since 2025 and is in Czech. The iOS app in the App Store is also in English, German, Polish and Slovak. The Android app is on [Google Play](https://play.google.com/store/apps/details?id=com.nkshub.recyclo). Accounts are created with an e-mail address or through Google. The page [Jak to funguje](https://recyclo.cz/jak-funguje) explains selling and buying step by step.
