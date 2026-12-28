@@ -1,18 +1,18 @@
 {
   "adminer": {
-    "stars": 7996,
+    "stars": 8008,
     "archived": false
   },
   "autogram": {
-    "stars": 156,
+    "stars": 157,
     "archived": false
   },
   "crawlee": {
-    "stars": 26818,
+    "stars": 26864,
     "archived": false
   },
   "latte": {
-    "stars": 1293,
+    "stars": 1294,
     "archived": false
   },
   "nette": {
@@ -36,7 +36,7 @@
     "archived": false
   },
   "nks-task-manager": {
-    "stars": 2,
+    "stars": 3,
     "archived": false
   },
   "nks-webdev-console": {
@@ -44,19 +44,19 @@
     "archived": false
   },
   "ownnotes": {
-    "stars": 0,
-    "archived": false
-  },
-  "owntalk": {
     "stars": 2,
     "archived": false
   },
+  "owntalk": {
+    "stars": 4,
+    "archived": false
+  },
   "phpstan": {
-    "stars": 14182,
+    "stars": 14188,
     "archived": false
   },
   "prusaslicer": {
-    "stars": 9586,
+    "stars": 9616,
     "archived": false
   },
   "textida": {
